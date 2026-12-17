@@ -63,4 +63,4 @@ Do not force-push to `main`; undo pushed commits with `git revert`.
 
 ## Author
 
-Alireza Asadi — DevOps course homework.
+Alireza Asaadi — DevOps course homework.
